@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# MS Office temp files
+~$*.docx
+~$*.xlsx
+
+# Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Development/scratch files
+scratch/
